@@ -1,0 +1,15 @@
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.AssemblyInfoInputs.cache
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.AssemblyInfo.cs
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.csproj.CoreCompileInputs.cache
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.sourcelink.json
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\bin\Debug\net8.0\DesignPattern.exe
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\bin\Debug\net8.0\DesignPattern.deps.json
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\bin\Debug\net8.0\DesignPattern.runtimeconfig.json
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\bin\Debug\net8.0\DesignPattern.dll
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\bin\Debug\net8.0\DesignPattern.pdb
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.dll
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\refint\DesignPattern.dll
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.pdb
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.genruntimeconfig.cache
+D:\UNI\BYT\Ass6\BYT_Ass6\DesignPattern\DesignPattern\obj\Debug\net8.0\ref\DesignPattern.dll
